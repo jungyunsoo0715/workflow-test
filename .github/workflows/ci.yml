@@ -1,0 +1,12 @@
+name: Backend CI
+
+on:
+  push:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Hello GitHub Actions
+        run: echo "Hello GitHub Actions!"
